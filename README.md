@@ -54,6 +54,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Exa](https://github.com/exa-labs/exa-mcp-server)** - Neural search engine for high-quality web data retrieval.
   * **[Statsnet](https://github.com/usenetstate/statsnet-mcp)** - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
   * **[Robot Speed](https://github.com/robot-speed/mcp)** - SEO / AI visibility MCP. Free tools at \`https://www.robot-speed.com/api/mcp/free\`; full remote at \`/api/mcp\`.
+  * **[WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP)** - Renders dynamic public pages or extracts structured fields and retrieves job results in batches through a metered API.
 
 ## 📊 Data & Analytics
 
