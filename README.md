@@ -51,6 +51,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** - Search screen text and audio transcripts captured by a running Screenpipe instance through MCP. Source available under the Screenpipe Commercial License; configured cloud services and connected AI clients can send context off-device.
   * **[Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack)** - Channel and thread context for team collaboration.
   * **[NeverApply](https://github.com/kasovy/neverapply-mcp)** - Hosted MCP (`https://neverapply.co/mcp`) for job search, matches, resume tailoring, interview prep, and approved applications (OAuth 2.1 PKCE).
+  * [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Find images in a team media library, draft social posts and schedule publication through OAuth.
 
 ## 🌐 Search & Web APIs
 
