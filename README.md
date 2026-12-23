@@ -74,3 +74,4 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Aident Loadout](https://github.com/Aident-AI/aident-skill)** - Remote MCP ([https://aident.ai](https://aident.ai)) connecting Codex, Claude Code, Cursor, ChatGPT and other MCP clients to their apps and 400+ Skills through one setup.
   * **[MCPJungle](https://www.google.com/search?q=https://github.com/duaraghav8/mcpjungle)** - A self-hosted registry and proxy for enterprise agents.
   * **[Composio](https://github.com/ComposioHQ/composio)** - Unified interface for connecting 500+ apps.
+  * **[PlugMCP directory](https://github.com/plugmcp-ai/plugmcp-mcp)** - Searches MCP servers and agent skills, compares servers, and returns the install config for the client.
