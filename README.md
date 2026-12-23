@@ -38,6 +38,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 💬 Communication & Workplace
 
+  * **[Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp)** - Hosted Streamable HTTP MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth) for B2B account research, 5-provider verified email and mobile enrichment, Research Tables, CRM sync, and multichannel sales sequences. See [documentation](https://www.autotouch.ai/docs/api/connect-chatgpt-claude).
   * **[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api)** - Hosted MCP and API for AI-agent social media planning, review, scheduling, and batch publishing. See the [social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) and [documentation](https://app.bulkpublish.com/docs).
   * **[Discord](https://github.com/modelcontextprotocol/servers/tree/main/src/discord)** - Interaction with Discord guilds and channels.
   * **[FairValid](https://github.com/moonlitnayeem/fairvalid-ai)** - Official integration for a hosted email-verification MCP service, with account authentication and 300 monthly free credits shared with FairMatch before paid additional use.
