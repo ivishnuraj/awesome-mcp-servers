@@ -52,6 +52,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 ## 🌐 Search & Web APIs
 
   * **[Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** - Web search capabilities using the Brave API.
+  * **[CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** - Read-only MCP server for searching rental cars and listing pickup cities and airports.
   * **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Convert web page content into LLM-friendly formats.
   * **[Mooncatcher Wire](https://www.mooncatcherwire.com/agents/)** - Free, keyless read-only remote MCP server (Streamable HTTP at `https://www.mooncatcherwire.com/mcp`) for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest.
   * **[Google Maps](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps)** - Location search and navigation capabilities.
