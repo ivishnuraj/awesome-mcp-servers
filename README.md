@@ -29,6 +29,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Kubernetes](https://www.google.com/search?q=https://github.com/modelcontextprotocol/servers/tree/main/src/kubernetes)** - Monitor and manage K8s clusters and pods.
   * **[Imagera MCP](https://github.com/alexadams6ix/imagera-skills)** - Hosted remote MCP server (`https://mcp.imagera.ai/mcp`, OAuth) for image, video, voice and music generation and editing, with a cost estimate before each run.
   * **[KubeStellar Console kc-agent](https://github.com/kubestellar/console)** - AI-powered MCP server for multi-cluster Kubernetes management across edge and cloud.
+  * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
   * **[Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)** - Retrieve and analyze error logs for debugging.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * **[Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** - Browser automation and web scraping.
