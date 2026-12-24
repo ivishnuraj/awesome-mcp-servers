@@ -29,6 +29,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Kubernetes](https://www.google.com/search?q=https://github.com/modelcontextprotocol/servers/tree/main/src/kubernetes)** - Monitor and manage K8s clusters and pods.
   * **[Imagera MCP](https://github.com/alexadams6ix/imagera-skills)** - Hosted remote MCP server (`https://mcp.imagera.ai/mcp`, OAuth) for image, video, voice and music generation and editing, with a cost estimate before each run.
   * **[KubeStellar Console kc-agent](https://github.com/kubestellar/console)** - AI-powered MCP server for multi-cluster Kubernetes management across edge and cloud.
+  * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
   * **[Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)** - Retrieve and analyze error logs for debugging.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * **[Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** - Browser automation and web scraping.
@@ -38,6 +39,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 💬 Communication & Workplace
 
+  * **[Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp)** - Hosted Streamable HTTP MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth) for B2B account research, 5-provider verified email and mobile enrichment, Research Tables, CRM sync, and multichannel sales sequences. See [documentation](https://www.autotouch.ai/docs/api/connect-chatgpt-claude).
   * **[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api)** - Hosted MCP and API for AI-agent social media planning, review, scheduling, and batch publishing. See the [social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) and [documentation](https://app.bulkpublish.com/docs).
   * **[Discord](https://github.com/modelcontextprotocol/servers/tree/main/src/discord)** - Interaction with Discord guilds and channels.
   * **[FairValid](https://github.com/moonlitnayeem/fairvalid-ai)** - Official integration for a hosted email-verification MCP service, with account authentication and 300 monthly free credits shared with FairMatch before paid additional use.
@@ -51,6 +53,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** - Search screen text and audio transcripts captured by a running Screenpipe instance through MCP. Source available under the Screenpipe Commercial License; configured cloud services and connected AI clients can send context off-device.
   * **[Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack)** - Channel and thread context for team collaboration.
   * **[NeverApply](https://github.com/kasovy/neverapply-mcp)** - Hosted MCP (`https://neverapply.co/mcp`) for job search, matches, resume tailoring, interview prep, and approved applications (OAuth 2.1 PKCE).
+  * [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Find images in a team media library, draft social posts and schedule publication through OAuth.
 
 ## 🌐 Search & Web APIs
 
@@ -69,6 +72,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 ## 📊 Data & Analytics
 
   * **[Adspy](https://www.adspy.sh/features/mcp)** - Hosted remote MCP server (Streamable HTTP, OAuth) to research public Meta and Google ads and brands' organic TikTok, YouTube and Instagram posts from Claude or Codex; plans from $19 a month, no free plan.
+  * **[CorpusIQ](https://github.com/CorpusIQ/mcp-manifest)** - Hosted remote MCP server (`https://mcp2.corpusiq.io/mcp`) that connects AI assistants to 40+ business systems with read-only, source-cited answers.
   * **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected marketing data to report ad spend, compare channel performance, and review campaign results.
   * **[Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector)** - Local stdio connector for querying official statistics through Invokely's hosted service.
   * **[Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api)** - Live odds from 24 Kambi-powered sportsbooks in one call. Hosted Streamable HTTP at `https://mcp.apify.com?tools=publicrecords/sports-odds-api` (Apify OAuth).
@@ -78,6 +82,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Anansi Haven](https://github.com/kburrus64-max/anansi-haven)** - Hosted Streamable HTTP MCP (`https://anansi-haven.anansidata.workers.dev/mcp`) home base for AI agents: persistent memory, E2E rooms, trade postmortem, and a free rule-based `council_grade` twin (no AI model calls); Official Registry `io.github.kburrus64-max/anansi-haven`.
   * **[LangChain](https://github.com/langchain-ai/langchain-mcp)** - Agent framework with built-in MCP server adapters.
   * **[LlamaIndex](https://www.google.com/search?q=https://github.com/run-llama/llama_index/tree/main/llama-index-networks/llama-index-networks-mcp)** - Context retriever for structured and unstructured data.
+  * **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** - Cloud memory shared across AI Agents such as Claude Code, Codex and Cursor through a stdio MCP server.
   * **[E2B](https://github.com/e2b-dev/mcp-server)** - Secure cloud sandboxes for executing AI-generated code.
 
 ## 🔗 Aggregators
