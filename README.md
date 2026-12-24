@@ -62,6 +62,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Convert web page content into LLM-friendly formats.
   * **[Mooncatcher Wire](https://www.mooncatcherwire.com/agents/)** - Free, keyless read-only remote MCP server (Streamable HTTP at `https://www.mooncatcherwire.com/mcp`) for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest.
   * **[Google Maps](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps)** - Location search and navigation capabilities.
+  * **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) offering 5 read-only clinical and medical reference tools across 8 live languages, paired with 5 installable `SKILL.md` skills and 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c).
   * **[Leadsets](https://github.com/leadsets/leadsets-mcp)** - Hosted remote MCP server for B2B people and company search, contact and company enrichment, email verification and company website scraping.
   * **[Zapier](https://www.google.com/search?q=https://zapier.com/blog/mcp-server/)** - Connects AI agents to 6,000+ app automations.
   * **[Exa](https://github.com/exa-labs/exa-mcp-server)** - Neural search engine for high-quality web data retrieval.
