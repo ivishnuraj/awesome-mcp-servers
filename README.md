@@ -72,6 +72,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 📊 Data & Analytics
 
+  * **[Tenderline.uk](https://tenderline.uk/ai-assistant)** - Hosted, read-only Streamable HTTP MCP (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) for UK public procurement intelligence: live tenders, buyers, suppliers, awards, and lot-level competition; Official Registry `uk.tenderline/supplier-mcp`.
   * **[Adspy](https://www.adspy.sh/features/mcp)** - Hosted remote MCP server (Streamable HTTP, OAuth) to research public Meta and Google ads and brands' organic TikTok, YouTube and Instagram posts from Claude or Codex; plans from $19 a month, no free plan.
   * **[CorpusIQ](https://github.com/CorpusIQ/mcp-manifest)** - Hosted remote MCP server (`https://mcp2.corpusiq.io/mcp`) that connects AI assistants to 40+ business systems with read-only, source-cited answers.
   * **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected marketing data to report ad spend, compare channel performance, and review campaign results.
