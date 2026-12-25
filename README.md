@@ -31,6 +31,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[KubeStellar Console kc-agent](https://github.com/kubestellar/console)** - AI-powered MCP server for multi-cluster Kubernetes management across edge and cloud.
   * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
   * **[Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)** - Retrieve and analyze error logs for debugging.
+  * [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures AI replies and returns signals with their source and availability through local stdio or self-hosted HTTP.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * **[Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** - Browser automation and web scraping.
   * **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** - MCP bridge for a local-first agent runtime with sandboxed sessions, credentials, approvals, and audit/replay.
