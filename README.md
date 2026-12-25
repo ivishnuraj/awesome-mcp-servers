@@ -36,6 +36,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** - MCP bridge for a local-first agent runtime with sandboxed sessions, credentials, approvals, and audit/replay.
   * [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
   * **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Advanced reasoning tool for complex problem-solving.
+  * [TxGuard](https://github.com/idioma/txguard) - Hosted remote MCP server (`https://txguard.aiutino-sfida.workers.dev/mcp`) that checks unsigned EVM and Solana transactions, tokens, addresses, EIP-712 signatures and x402 payment requests before an AI agent signs, returning ALLOW/WARN/BLOCK.
 
 ## 💬 Communication & Workplace
 
