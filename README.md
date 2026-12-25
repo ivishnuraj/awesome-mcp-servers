@@ -73,6 +73,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 ## 📊 Data & Analytics
 
   * **[Adspy](https://www.adspy.sh/features/mcp)** - Hosted remote MCP server (Streamable HTTP, OAuth) to research public Meta and Google ads and brands' organic TikTok, YouTube and Instagram posts from Claude or Codex; plans from $19 a month, no free plan.
+  * **[Baywick Property Market](https://www.baywick.co.uk/developers/mcp/)** - Hosted remote MCP server (`https://www.baywick.co.uk/mcp/`, no auth) that compares recorded house sales across England and Wales, checks budgets and explains home estimates.
   * **[Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp)** - Hosted remote MCP server (`https://mcp.aicarvideo.com/mcp`, no auth) that checks used-car listing text and photo metadata for completeness and presentation and returns a 0-100 score with concrete fixes; Official Registry `com.aicarvideo/car-listing-check`.
   * **[CorpusIQ](https://github.com/CorpusIQ/mcp-manifest)** - Hosted remote MCP server (`https://mcp2.corpusiq.io/mcp`) that connects AI assistants to 40+ business systems with read-only, source-cited answers.
   * **[Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp)** - Hosted remote MCP server (`https://mcp.profilfoto-ki.de/mcp`, no auth) for technical checks of application and profile photos (dimensions, crop, quality) with recommendations; Official Registry `de.profilfoto-ki/headshot-check`.
