@@ -19,6 +19,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 🛠️ Developer Tools & Infrastructure
 
+  * **[AgencyX](https://github.com/innovibe/agencyx-mcp)** - Hosted remote MCP server (`https://cms.agencyx.dev/api/mcp`, OAuth) for creating, editing and publishing small-business websites. Free plan available.
   * **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)** - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
   * **[DIYPets](https://github.com/smresponsibilities/diypets)** - Cross-platform Rust desktop mascot engine; its local stdio MCP server lets coding agents trigger pet reactions, speech bubbles, toys, and herds of up to eight pets.
   * **[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/github)** - Repository management, PRs, and issue tracking.
