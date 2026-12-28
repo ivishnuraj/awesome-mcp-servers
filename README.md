@@ -78,6 +78,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 📊 Data & Analytics
 
+  * **[Tenderline.uk](https://tenderline.uk/ai-assistant)** - Hosted, read-only Streamable HTTP MCP (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) for UK public procurement intelligence: live tenders, buyers, suppliers, awards, and lot-level competition; Official Registry `uk.tenderline/supplier-mcp`.
   * **[Adspy](https://www.adspy.sh/features/mcp)** - Hosted remote MCP server (Streamable HTTP, OAuth) to research public Meta and Google ads and brands' organic TikTok, YouTube and Instagram posts from Claude or Codex; plans from $19 a month, no free plan.
   * **[Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)** - Search onchain lending markets and calculate treasury balances after reserves and committed payments via Streamable HTTP (`https://www.bitpont.com/api/v1/mcp`).
   * **[Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp)** - Hosted remote MCP server (`https://mcp.aicarvideo.com/mcp`, no auth) that checks used-car listing text and photo metadata for completeness and presentation and returns a 0-100 score with concrete fixes; Official Registry `com.aicarvideo/car-listing-check`.
