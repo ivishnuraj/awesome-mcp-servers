@@ -64,6 +64,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 🌐 Search & Web APIs
 
+  * **[Airscale](https://docs.airscale.io/mcp/airscale-mcp-server)** - Hosted remote Streamable HTTP MCP server (`https://mcp.airscale.io/mcp`, OAuth 2.0 with PKCE or Bearer API key, 45 tools) for B2B lead generation, waterfall email and phone enrichment across 30+ data providers, and AI lead research.
   * **[Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** - Web search capabilities using the Brave API.
   * **[CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** - Read-only MCP server for searching rental cars and listing pickup cities and airports.
   * **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Convert web page content into LLM-friendly formats.
