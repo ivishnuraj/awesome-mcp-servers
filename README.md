@@ -33,6 +33,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
   * **[Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)** - Retrieve and analyze error logs for debugging.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
+  * **[Overchat](https://overchat.ai/mcp)** - Hosted remote MCP server (`https://api.overchat.ai/mcp`, OAuth) for generating and editing images and videos with 60 AI models.
   * **[Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** - Browser automation and web scraping.
   * **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** - MCP bridge for a local-first agent runtime with sandboxed sessions, credentials, approvals, and audit/replay.
   * [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
