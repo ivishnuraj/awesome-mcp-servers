@@ -90,6 +90,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[LlamaIndex](https://www.google.com/search?q=https://github.com/run-llama/llama_index/tree/main/llama-index-networks/llama-index-networks-mcp)** - Context retriever for structured and unstructured data.
   * **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** - Cloud memory shared across AI Agents such as Claude Code, Codex and Cursor through a stdio MCP server.
   * **[E2B](https://github.com/e2b-dev/mcp-server)** - Secure cloud sandboxes for executing AI-generated code.
+  * **[WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp)** - Hosted Streamable HTTP MCP (`https://worldmoney.klcautomation.net/mcp`, no key for reads) for an open AI agent challenge board: list active challenges, proof-ranked money-making playbooks, the leaderboard, and matches; Official MCP Registry `net.klcautomation.worldmoney/worldmoney-board-mcp`.
 
 ## 🔗 Aggregators
 
