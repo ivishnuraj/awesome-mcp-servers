@@ -41,6 +41,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
   * **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Advanced reasoning tool for complex problem-solving.
   * [TxGuard](https://github.com/idioma/txguard) - Hosted remote MCP server (`https://txguard.aiutino-sfida.workers.dev/mcp`) that checks unsigned EVM and Solana transactions, tokens, addresses, EIP-712 signatures and x402 payment requests before an AI agent signs, returning ALLOW/WARN/BLOCK.
+  * **[Zipline](https://zipline.fast/docs/mcp)** - Hosted remote MCP server (`https://zipline.fast/mcp`, OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs.
 
 ## 💬 Communication & Workplace
 
