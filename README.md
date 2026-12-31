@@ -90,6 +90,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected marketing data to report ad spend, compare channel performance, and review campaign results.
   * **[Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector)** - Local stdio connector for querying official statistics through Invokely's hosted service.
   * **[Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api)** - Live odds from 24 Kambi-powered sportsbooks in one call. Hosted Streamable HTTP at `https://mcp.apify.com?tools=publicrecords/sports-odds-api` (Apify OAuth).
+  * **[VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp)** - Searches local US procurement data for state DOT bid tabs, pay item price quartiles, response windows and agency portals.
   * **[whichprogram](https://www.whichprogram.com/mcp/help)** - Find affiliate programs by country or network and compare commissions and cookie windows across up to four programs.
 
 ## 🤖 AI Frameworks & Orchestrators
