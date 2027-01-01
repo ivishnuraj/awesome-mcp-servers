@@ -62,6 +62,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Slack](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack)** - Archived reference. Channel and thread context for team collaboration.
   * **[NeverApply](https://github.com/kasovy/neverapply-mcp)** - Hosted MCP (`https://neverapply.co/mcp`) for job search, matches, resume tailoring, interview prep, and approved applications (OAuth 2.1 PKCE).
   * [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Find images in a team media library, draft social posts and schedule publication through OAuth.
+  * [TokPortal](https://github.com/tokportal/tokportal-mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers. Supports remote OAuth and local stdio. Managed accounts are paid.
 
 ## 🌐 Search & Web APIs
 
