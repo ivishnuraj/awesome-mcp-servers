@@ -8,8 +8,8 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 ## 🗄️ Databases & Storage
 
   * [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha Rust MCP server for encrypted, append-only knowledge with scoped, expiring grants; MIT licensed, built from source.
-  * **[Postgres](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres)** - Official read-only and schema-aware database access.
-  * **[SQLite](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite)** - Local database management and querying.
+  * **[Postgres](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres)** - Archived reference. Inspect PostgreSQL schemas and run read-only queries.
+  * **[SQLite](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite)** - Archived reference. Local database management and querying.
   * **[Supabase](https://www.google.com/search?q=https://github.com/supabase/mcp-server)** - Serverless Postgres-based context with edge function support.
   * **[Neon](https://github.com/neondatabase/mcp-server-neon)** - Serverless Postgres with branching capabilities.
   * **[Pinecone](https://www.google.com/search?q=https://github.com/pinecone-io/mcp-server-pinecone)** - Fast vector-based retrieval for similarity search.
@@ -23,8 +23,8 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)** - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
   * **[Clayton Cybersecurity MCP](https://github.com/claytoncybersecurity/claytoncyber-mcp)** - Hosted remote Streamable HTTP MCP server (`https://claytoncyber.com/mcp/devsecops`, `https://claytoncyber.com/mcp/secops`, `https://claytoncyber.com/mcp/osint`, and full `/mcp`; no auth) providing deterministic offline security, IaC, cloud, API, CI/CD, and passive OSINT auditing tools; Official Registry `io.github.claytoncybersecurity/claytoncyber-mcp`.
   * **[DIYPets](https://github.com/smresponsibilities/diypets)** - Cross-platform Rust desktop mascot engine; its local stdio MCP server lets coding agents trigger pet reactions, speech bubbles, toys, and herds of up to eight pets.
-  * **[GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/github)** - Repository management, PRs, and issue tracking.
-  * **[GitLab](https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab)** - Full GitLab API integration for projects and CI/CD.
+  * **[GitHub](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github)** - Archived reference. Repository management, PRs, and issue tracking.
+  * **[GitLab](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab)** - Archived reference. Full GitLab API integration for projects and CI/CD.
   * **[Docker](https://www.google.com/search?q=https://github.com/appcypher/mcp-server-docker)** - Seamless container and compose stack management.
   * **[deed.page](https://github.com/f-o-x11/deed-page-skill)** - Hosted remote MCP server (`https://deed.page/mcp`) that publishes static HTML files or folders to a public HTTPS URL, then updates or deletes them.
   * [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Local macOS stdio MCP server for DNS, latency, proxy and connection diagnostics; GPL-3.0-only.
@@ -32,15 +32,16 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Imagera MCP](https://github.com/alexadams6ix/imagera-skills)** - Hosted remote MCP server (`https://mcp.imagera.ai/mcp`, OAuth) for image, video, voice and music generation and editing, with a cost estimate before each run.
   * **[KubeStellar Console kc-agent](https://github.com/kubestellar/console)** - AI-powered MCP server for multi-cluster Kubernetes management across edge and cloud.
   * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
-  * **[Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)** - Retrieve and analyze error logs for debugging.
+  * **[Sentry](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry)** - Archived reference. Retrieve and analyze error logs for debugging.
   * [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures AI replies and returns signals with their source and availability through local stdio or self-hosted HTTP.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * **[Overchat](https://overchat.ai/mcp)** - Hosted remote MCP server (`https://api.overchat.ai/mcp`, OAuth) for generating and editing images and videos with 60 AI models.
-  * **[Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)** - Browser automation and web scraping.
+  * **[Puppeteer](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer)** - Archived reference. Browser automation and web scraping.
   * **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** - MCP bridge for a local-first agent runtime with sandboxed sessions, credentials, approvals, and audit/replay.
   * [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
   * **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Advanced reasoning tool for complex problem-solving.
   * [TxGuard](https://github.com/idioma/txguard) - Hosted remote MCP server (`https://txguard.aiutino-sfida.workers.dev/mcp`) that checks unsigned EVM and Solana transactions, tokens, addresses, EIP-712 signatures and x402 payment requests before an AI agent signs, returning ALLOW/WARN/BLOCK.
+  * **[Zipline](https://zipline.fast/docs/mcp)** - Hosted remote MCP server (`https://zipline.fast/mcp`, OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs.
 
 ## 💬 Communication & Workplace
 
@@ -58,18 +59,18 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Notion](https://www.google.com/search?q=https://github.com/michaelfester/mcp-notion)** - Real-time access to pages, tasks, and databases.
   * [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) - Draft email campaigns, analyze popup and form performance, and build audience segments through the official hosted MCP server.
   * **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** - Search screen text and audio transcripts captured by a running Screenpipe instance through MCP. Source available under the Screenpipe Commercial License; configured cloud services and connected AI clients can send context off-device.
-  * **[Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack)** - Channel and thread context for team collaboration.
+  * **[Slack](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack)** - Archived reference. Channel and thread context for team collaboration.
   * **[NeverApply](https://github.com/kasovy/neverapply-mcp)** - Hosted MCP (`https://neverapply.co/mcp`) for job search, matches, resume tailoring, interview prep, and approved applications (OAuth 2.1 PKCE).
   * [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Find images in a team media library, draft social posts and schedule publication through OAuth.
 
 ## 🌐 Search & Web APIs
 
   * **[Altworthy](https://github.com/robertkeus/altworthy-mcp)** - Find alternatives to Big Tech apps and compare their owners, prices and licenses with dated sources.
-  * **[Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** - Web search capabilities using the Brave API.
+  * **[Brave Search](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search)** - Archived reference. Web search capabilities using the Brave API.
   * **[CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** - Read-only MCP server for searching rental cars and listing pickup cities and airports.
   * **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Convert web page content into LLM-friendly formats.
   * **[Mooncatcher Wire](https://www.mooncatcherwire.com/agents/)** - Free, keyless read-only remote MCP server (Streamable HTTP at `https://www.mooncatcherwire.com/mcp`) for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest.
-  * **[Google Maps](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps)** - Location search and navigation capabilities.
+  * **[Google Maps](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/google-maps)** - Archived reference. Location search and navigation capabilities.
   * **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) offering 5 read-only clinical and medical reference tools across 8 live languages, paired with 5 installable `SKILL.md` skills and 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c).
   * **[Leadsets](https://github.com/leadsets/leadsets-mcp)** - Hosted remote MCP server for B2B people and company search, contact and company enrichment, email verification and company website scraping.
   * **[Research Agent by Nova](https://github.com/civai-technologies/research-agent-mcp-by-nova-civai)** - Hosted Streamable HTTP MCP server (`https://nova.civai.co/mcp/agents/research-agent`) that runs multi-step web research and writes a report with sources. Tool calls need a Nova account (OAuth or API key).
