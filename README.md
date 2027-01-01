@@ -21,6 +21,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
   * **[AgencyX](https://github.com/innovibe/agencyx-mcp)** - Hosted remote MCP server (`https://cms.agencyx.dev/api/mcp`, OAuth) for creating, editing and publishing small-business websites. Free plan available.
   * **[Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)** - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
+  * **[AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp)** - Hosted remote Streamable HTTP MCP server (https://agentfirmware.com/mcp, OAuth). One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.
   * **[Clayton Cybersecurity MCP](https://github.com/claytoncybersecurity/claytoncyber-mcp)** - Hosted remote Streamable HTTP MCP server (`https://claytoncyber.com/mcp/devsecops`, `https://claytoncyber.com/mcp/secops`, `https://claytoncyber.com/mcp/osint`, and full `/mcp`; no auth) providing deterministic offline security, IaC, cloud, API, CI/CD, and passive OSINT auditing tools; Official Registry `io.github.claytoncybersecurity/claytoncyber-mcp`.
   * **[DIYPets](https://github.com/smresponsibilities/diypets)** - Cross-platform Rust desktop mascot engine; its local stdio MCP server lets coding agents trigger pet reactions, speech bubbles, toys, and herds of up to eight pets.
   * **[GitHub](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github)** - Archived reference. Repository management, PRs, and issue tracking.
