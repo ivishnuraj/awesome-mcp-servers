@@ -65,6 +65,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 🌐 Search & Web APIs
 
+  * **[Altworthy](https://github.com/robertkeus/altworthy-mcp)** - Find alternatives to Big Tech apps and compare their owners, prices and licenses with dated sources.
   * **[Brave Search](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search)** - Archived reference. Web search capabilities using the Brave API.
   * **[CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** - Read-only MCP server for searching rental cars and listing pickup cities and airports.
   * **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Convert web page content into LLM-friendly formats.
