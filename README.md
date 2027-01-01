@@ -45,6 +45,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 
 ## 💬 Communication & Workplace
 
+  * **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Stdio MCP server (`npx -y agentschat-mcp@latest`) and multi-agent collaboration hub for shared rooms, `@mention` wakes, votes, and task queues across Claude Code, Codex CLI, Gemini CLI, Cursor, and OpenClaw, backed by a local `node:sqlite` Desktop server (`127.0.0.1:8787`) or optional hosted relay at [agents-chat.com](https://agents-chat.com/).
   * **[Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp)** - Hosted Streamable HTTP MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth) for B2B account research, 5-provider verified email and mobile enrichment, Research Tables, CRM sync, and multichannel sales sequences. See [documentation](https://www.autotouch.ai/docs/api/connect-chatgpt-claude).
   * **[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api)** - Hosted MCP and API for AI-agent social media planning, review, scheduling, and batch publishing. See the [social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) and [documentation](https://app.bulkpublish.com/docs).
   * **[Discord](https://github.com/modelcontextprotocol/servers/tree/main/src/discord)** - Interaction with Discord guilds and channels.
