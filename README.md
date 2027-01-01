@@ -78,6 +78,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Statsnet](https://github.com/usenetstate/statsnet-mcp)** - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
   * **[Robot Speed](https://github.com/robot-speed/mcp)** - SEO / AI visibility MCP. Free tools at \`https://www.robot-speed.com/api/mcp/free\`; full remote at \`/api/mcp\`.
   * **[WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP)** - Renders dynamic public pages or extracts structured fields and retrieves job results in batches through a metered API.
+  * [Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp) - Free hosted read-only MCP server (Streamable HTTP at https://tripshelf.pages.dev/mcp/all) for day-by-day trip plans in Korea and 21 other countries, with estimated costs and travel times, duty-free rules for 17 countries and booking links. No account or API key.
 
 ## 📊 Data & Analytics
 
