@@ -32,6 +32,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Imagera MCP](https://github.com/alexadams6ix/imagera-skills)** - Hosted remote MCP server (`https://mcp.imagera.ai/mcp`, OAuth) for image, video, voice and music generation and editing, with a cost estimate before each run.
   * **[KubeStellar Console kc-agent](https://github.com/kubestellar/console)** - AI-powered MCP server for multi-cluster Kubernetes management across edge and cloud.
   * **[MartLLM](https://martllm.com/docs/mcp)** - Hosted remote MCP server (`https://api.martllm.com/mcp/public`, keyless) for product image and short ad video generation from a URL or prompt, with a cost quote returned before each call.
+  * **[MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp)** - MIT-licensed local Go stdio MCP server (`find_vps_plans`) for filtering MOTSELL European KVM NVMe VPS specs and 1/3/6/12-month USD pricing from `motsell.com/catalog.json` with no API key.
   * **[Sentry](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sentry)** - Archived reference. Retrieve and analyze error logs for debugging.
   * [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures AI replies and returns signals with their source and availability through local stdio or self-hosted HTTP.
   * **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
