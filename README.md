@@ -89,6 +89,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
   * **[Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp)** - Hosted remote MCP server (`https://mcp.profilfoto-ki.de/mcp`, no auth) for technical checks of application and profile photos (dimensions, crop, quality) with recommendations; Official Registry `de.profilfoto-ki/headshot-check`.
   * **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected marketing data to report ad spend, compare channel performance, and review campaign results.
   * **[Invokely MCP connector](https://github.com/estevecastells/invokely-mcp-connector)** - Local stdio connector for querying official statistics through Invokely's hosted service.
+  * **[Public Data Desk](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp)** - Searches US federal contracts, grants, awards, and healthcare providers.
   * **[Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api)** - Live odds from 24 Kambi-powered sportsbooks in one call. Hosted Streamable HTTP at `https://mcp.apify.com?tools=publicrecords/sports-odds-api` (Apify OAuth).
   * **[whichprogram](https://www.whichprogram.com/mcp/help)** - Find affiliate programs by country or network and compare commissions and cookie windows across up to four programs.
 
